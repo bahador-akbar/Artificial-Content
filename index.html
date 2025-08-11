@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تولید محتوای هوشمند</title>
+  <link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>تولید محتوای هوشمند</h1>
+
+    <label>نوع محتوا:</label>
+    <select id="kind">
+      <option value="caption">کپشن اینستاگرام</option>
+      <option value="product">توضیح محصول</option>
+      <option value="title">تیتر</option>
+      <option value="article">مقاله کوتاه</option>
+    </select>
+
+    <label>موضوع / کلیدواژه:</label>
+    <textarea id="userInput" placeholder="مثلاً: فروشگاه کیف چرمی"></textarea>
+
+    <button id="generateBtn">تولید محتوا</button>
+
+    <div id="resultBox">
+      <h3>خروجی:</h3>
+      <div id="output"></div>
+      <div class="actions">
+        <button id="copyBtn">کپی</button>
+        <button id="downloadBtn">دانلود PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="static/script.js"></script>
+</body>
+</html>
